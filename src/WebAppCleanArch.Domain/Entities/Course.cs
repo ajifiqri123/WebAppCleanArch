@@ -10,12 +10,12 @@ public class Course
 
     [Required]
     [StringLength(100)]
-    public string CourseName { get; set; }
+    public string CourseName { get; set; } = string.Empty;  
 
     // FK
     public int StudentId { get; set; }
 
     // Navigation
     [ForeignKey(nameof(StudentId))]
-    public Student Student { get; set; }
+    public Student Student { get; set; } = null!;  
 }
